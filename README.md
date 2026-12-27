@@ -19,7 +19,7 @@ Windows 10 vagy 11 (64 bites) kell hozzá. Töltsd le a `Gameshelf-Telepito-….
 Csak erről az oldalról töltsd le. A kiadások leírásában ott az SHA-256 ellenőrzőösszeg, PowerShellben így hasonlíthatod össze:
 
 ```powershell
-Get-FileHash .\Gameshelf-Telepito-2.14.0.exe
+Get-FileHash .\Gameshelf-Telepito-2.15.1.exe
 ```
 
 Az új változatokat a program innen tölti le magától, és csak a készítő kulcsával aláírt, sértetlen telepítőt indítja el. A `frissites.json` ehhez kell, külön nem kell letölteni.
