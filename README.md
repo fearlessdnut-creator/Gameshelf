@@ -23,7 +23,7 @@ Windows 10 vagy 11 (64 bites) kell hozzá. Töltsd le a `Gameshelf-Telepito-….
 Csak erről az oldalról töltsd le. A kiadások leírásában ott az SHA-256 ellenőrzőösszeg, PowerShellben így hasonlíthatod össze:
 
 ```powershell
-Get-FileHash .\Gameshelf-Telepito-2.20.0.exe
+Get-FileHash .\Gameshelf-Telepito-2.21.0.exe
 ```
 
 Az új változatokat a program innen tölti le magától, és csak a készítő kulcsával aláírt, sértetlen telepítőt indítja el. A `frissites.json` ehhez kell, külön nem kell letölteni.
@@ -45,6 +45,7 @@ A game launcher for Windows: your Steam, Epic Games, GOG, Xbox, EA, Amazon Games
 - Backs up your saves, to a cloud folder too.
 - Playtime statistics, achievements, a wish list that watches prices, and a storage overview.
 - A pop-up for new Steam achievements, in four styles with their own sounds.
+- Still and moving covers from SteamGridDB, with your own free key.
 - In English and Hungarian. Choose the language on the first page of the installer or in the settings.
 
 It needs Windows 10 or 11 (64-bit). Download `Gameshelf-Telepito-….exe` ("telepítő" means installer) and run it. It is not signed with a code signing certificate, so Windows may warn you. Download it from this page only; the SHA-256 checksum is in the description of each release.
